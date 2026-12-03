@@ -1,0 +1,29 @@
+# Android Studio
+*.iml
+.gradle/
+.idea/
+.DS_Store
+
+# Build files
+build/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local configuration
+local.properties
+
+# Security & API keys
+secrets.properties
+.env
+.env.*
+apikey.properties
+
+# Signing keys
+*.jks
+*.keystore
+keystore.properties
+
+# Log files
+*.log
